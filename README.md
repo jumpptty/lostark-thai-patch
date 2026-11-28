@@ -4,10 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/jumpptty/lostark-thai-patch/releases/latest/download/ThaiPatcher.exe">
-    <img src="https://img.shields.io/badge/Download-ThaiPatcher.exe-E8B04A?style=for-the-badge&labelColor=141A2E" alt="ดาวน์โหลด ThaiPatcher.exe" height="60">
+    <img src="assets/download-button.png" alt="ดาวน์โหลด ThaiPatcher.exe" width="380">
   </a>
-  <br>
-  <b>กดปุ่มด้านบนเพื่อดาวน์โหลด ThaiPatcher.exe</b>
 </p>
 
 ## วิธีใช้
