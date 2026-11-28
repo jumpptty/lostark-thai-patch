@@ -2,6 +2,14 @@
 
 แพตช์ภาษาไทยแบบแฟนเมดสำหรับ Lost Ark เซิร์ฟเวอร์ไต้หวัน แปลเกือบทั้งเกม (ประมาณ 586,000 ข้อความ)
 
+<p align="center">
+  <a href="https://github.com/jumpptty/lostark-thai-patch/releases/latest/download/ThaiPatcher.exe">
+    <img src="https://img.shields.io/badge/Download-ThaiPatcher.exe-E8B04A?style=for-the-badge&labelColor=141A2E" alt="ดาวน์โหลด ThaiPatcher.exe" height="60">
+  </a>
+  <br>
+  <b>กดปุ่มด้านบนเพื่อดาวน์โหลด ThaiPatcher.exe</b>
+</p>
+
 ## วิธีใช้
 
 1. ดาวน์โหลด **ThaiPatcher.exe** จาก [Release ล่าสุด](https://github.com/jumpptty/lostark-thai-patch/releases/latest)
